@@ -1,4 +1,4 @@
-PHPExtMan** is a fast, modern desktop application and command-line utility for managing PHP extensions across Windows, macOS, and Linux.
+**PHPExtMan** is a fast, modern desktop application and command-line utility for managing PHP extensions across Windows, macOS, and Linux.
 
 ---
 
