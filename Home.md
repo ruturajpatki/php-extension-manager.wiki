@@ -1,1 +1,1 @@
-Welcome to the php-extension-manager wiki!
+PHPExtMan makes managing PHP extensions effortless across local server environments (XAMPP, Laragon, WampServer, Chocolatey, Scoop, Homebrew, and Laravel Herd). Powered by a headless Dart engine (PHPExtManSDK), it automatically resolves system PHP installations, inspects physical DLL/SO binaries, extracts native Win32 metadata, and safely mutates php.ini files without disrupting formatting or indentation.
